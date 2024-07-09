@@ -1,1 +1,3 @@
-test
+For fun, I wanted to link the domain to the IP address of the Minecraft server that I host. This would let users access the server more easily. Users could connect to the server through **boxter.fun** instead of having to input a long numerical address.
+
+I was able to do this through the **SRV** DNS record. This type of record allows a user to connect to a specific service (in this case, my Minecraft server) rather than to the machine in its entirety. 
